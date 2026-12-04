@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": "DE: Offizielle Erstveröffentlichung von Chii Arcade Desktop 1.0.0 für Linux (x86_64 AppImage): Katalog-Downloads mit Prüfsummen und verwalteten Updates, freiwilliges Chii-Arcade-SSO und Chii Cloud, Offline-Spiel ohne Konto sowie kryptografisch signierte Launcher-Updates.\nEN: Official initial release of Chii Arcade Desktop 1.0.0 for Linux (x86_64 AppImage): managed catalog installs and updates with checksum verification, optional Chii Arcade SSO and Chii Cloud, offline play without an account, and cryptographically signed launcher updates.",
+  "pub_date": "2026-12-04T20:17:48Z",
+  "platforms": {
+    "linux-x86_64": {
+      "url": "https://github.com/ChobitsChii/chii-arcade-desktop-releases/releases/download/desktop-stable-v1.0.0/chii-arcade-desktop-stable-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWEh0Qy9VNm5UU2h6SGdtd3ZISG82VGJHUHNTSWd2cVFlRmZpdXVPRXMzVU9iSGd6cUp3Z0lOZzQ5YjdZRGFVRlZSNkVxemVxdjFCaXZzcEczRG90YzZEV0JxUFFpWXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE1NDU0CWZpbGU6Y2hpaS1hcmNhZGUtZGVza3RvcC1zdGFibGUtbGludXgteDg2XzY0LkFwcEltYWdlCXZlcnNpb246MS4wLjAKSU9GVThwazM3TjVRN1dDZTRwNDRGZXR2TzNnQkhiRE5VRVRWZWNDa0JSU2ZpV3dRQnMwbExBTkRoSjhnTkFLTmZKZW16Tnlvenl6WkpjZCtCcExuQlE9PQo="
+    }
+  }
+}

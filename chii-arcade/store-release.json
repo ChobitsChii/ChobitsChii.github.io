@@ -3,12 +3,12 @@
   "channel": "stable",
   "release": {
     "packageName": "io.github.chobitschii.chiiarcade",
-    "versionName": "1.0.17",
-    "versionCode": 17,
-    "apkUrl": "https://github.com/ChobitsChii/chii-arcade-releases/releases/download/store-v1.0.17/chii-arcade-v1.0.17.apk",
-    "sizeBytes": 6636176,
-    "sha256": "fb5a0242ded3cafa90c1583e1da884ea8a1dd9be9947555710da9bdd0826efae",
+    "versionName": "2.0.0",
+    "versionCode": 20,
+    "apkUrl": "https://github.com/ChobitsChii/chii-arcade-releases/releases/download/store-v2.0.0/chii-arcade-v2.0.0.apk",
+    "sizeBytes": 9615612,
+    "sha256": "b865a8f7c61cb2c1e1d4867f669bdbaad4698559c29ce116f3f87ac6fab4b435",
     "signingCertificateSha256": "41b56da15911be8bf8ee05760bd0bf22f11a658ae4cd8b4477d21cf3d662ea1b",
-    "publishedAt": "2026-11-23T05:08:07.269114Z"
+    "publishedAt": "2026-12-04T18:43:00.851715Z"
   }
 }

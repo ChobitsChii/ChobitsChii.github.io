@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "notes": "DE: Großes Dual-Mode-Update für Linux (AppImage) und Windows (Installer): neuer Vollbild-GameMode mit nativer Controller-Navigation, Steam-Deck-Unterstützung, automatischer Steam-Integration, QR-Code-Anmeldung, verbessertem einzeiligen TopBar-Layout mit interaktiven Status-Overlays, offiziellem Chii-Arcade-Logo, fixierter Desktop-Sidebar sowie optimierter Spiele-Sortierung und Archivprüfung (.tar.gz / .zip).\nEN: Major dual-mode update for Linux (AppImage) and Windows (NSIS installer): introduces full-screen GameMode with native controller navigation, Steam Deck support, automatic Steam integration, QR code sign-in, single-row TopBar with interactive network and controller overlays, official Chii Arcade branding, pinned Desktop sidebar, and newest-first build sorting with strict .tar.gz/.zip archive verification.",
-  "pub_date": "2026-12-07T16:05:55Z",
+  "version": "1.1.1",
+  "notes": "DE: DesktopMode startet jetzt standardmäßig maximiert mit arbeitsflächenbewusster Fenstergröße (1200×680) inklusive Titelleisten-Reserve sowie automatischer Linux-Wayland-Icon-Registrierung für das Chii-Arcade-Logo.\nEN: DesktopMode now starts maximized by default with work-area-aware sizing (1200×680) reserving room for titlebars, plus automatic Linux Wayland desktop/icon registration showing the official Chii Arcade logo.",
+  "pub_date": "2026-12-07T16:54:10Z",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://github.com/ChobitsChii/chii-arcade-desktop-releases/releases/download/desktop-stable-v1.1.0/chii-arcade-desktop-stable-linux-x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWEh0Qy9VNm5UU3VXR0dORWIydWROK0FPaU5BcHdjdk8waU5VZTR6a3BhNHhYRFRwVkp6ZHgvQWJmWTdpRi9rU05xQld5eXVWZTlRMC96SzY1ODdaYkovbkhZSDJKOUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU5NTUwCWZpbGU6Y2hpaS1hcmNhZGUtZGVza3RvcC1zdGFibGUtbGludXgteDg2XzY0LkFwcEltYWdlCXZlcnNpb246MS4xLjAKV0c1QzJ3cHl1em5jUWRYSVlTajRycjZ1OWxZMHM5d1daN0tUNjkyQml4S0pOcDd4T3YwRVNXam5xR0JDb296SVdUWDdmS0k0cGI4d3ZyWGFYMXg2QVE9PQo="
+      "url": "https://github.com/ChobitsChii/chii-arcade-desktop-releases/releases/download/desktop-stable-v1.1.1/chii-arcade-desktop-stable-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWEh0Qy9VNm5UU3BNSis0elZVUFU2WFJsU0pMT3gvSEhreUtDWjZMcVVQajN4bkFkTEViQ1M3b3VnN2RtRGdEdlgrREo2VEo2cUxKU2xtQW9vbUFLZGVvRGZ2OHUwSUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYyNDQ2CWZpbGU6Y2hpaS1hcmNhZGUtZGVza3RvcC1zdGFibGUtbGludXgteDg2XzY0LkFwcEltYWdlCXZlcnNpb246MS4xLjEKRmJ4U0FhMGs5QVA2dWJ1ZE5uYTBidUZYQThhQ2JweFFmZ2FDMDZkK05WUk5uRmh6TU9ISnFyMWRYTzR3NlhnUndidmplWFJIWGRkYmV3WVRCK2ZtQkE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/ChobitsChii/chii-arcade-desktop-releases/releases/download/desktop-stable-v1.1.0/chii-arcade-desktop-stable-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWEh0Qy9VNm5UU3BuQk9SWGRTL0hQUW56YzRXT1lPTjloMWJRcysvbXRiM1ZQeHpwV3ZsK1pTYVY3MW9mSWY5RzNlaXRHRTJTbkdGWFdiUmhRV3JWRGpaYUVoazlZVHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU5NTU1CWZpbGU6Y2hpaS1hcmNhZGUtZGVza3RvcC1zdGFibGUtd2luZG93cy14ODZfNjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAKdGlvMjBQNDJFaGdLK1lOUXNLb0NlYXZja0o3QndLTWh0UVBiWEpTdjdTUFJYV2c5bG9mWS8zbXlrTnZvVVVYUFhJeDNXV291NUZsamF1Yk5jYkNPQ1E9PQo="
+      "url": "https://github.com/ChobitsChii/chii-arcade-desktop-releases/releases/download/desktop-stable-v1.1.1/chii-arcade-desktop-stable-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWEh0Qy9VNm5UU2szZGZGUXlyOVdkbm03UThwbHVXdnhkeFBkbUc5dmxjSnBqcFAzNDlRRTk4N2M2MTR3eTFCQUJTN0tuS1RpVlU3ZzNRTnNtVGcvK0pTRWRlMWdCQ2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYyNDUwCWZpbGU6Y2hpaS1hcmNhZGUtZGVza3RvcC1zdGFibGUtd2luZG93cy14ODZfNjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjEKMlgzVWw1VWRBTUt4eVRvWFVmc1l5VVhZWlUxVzAvcHk4V0R4emJ5Ukk4TFVEQWljdDBlQnBBZlU1Y0JxSWhidEpjdzZ4V0FvODhZeC9YUmxVc0tXQVE9PQo="
     }
   }
 }
